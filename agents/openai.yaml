@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visio 原生回路绘图"
+  short_description: "保留母版布局，绘制逐元素可编辑的回路图，检查整体移动与复制后的稳定性"
+  default_prompt: "请使用 $visio-native-circuits，按我的母版和参考工况绘制原生可编辑 Visio 回路，并检查整体移动和复制到 PPT 的效果。"
